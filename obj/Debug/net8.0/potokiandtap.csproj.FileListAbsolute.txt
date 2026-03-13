@@ -1,0 +1,14 @@
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\bin\Debug\net8.0\potokiandtap.exe
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\bin\Debug\net8.0\potokiandtap.deps.json
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\bin\Debug\net8.0\potokiandtap.runtimeconfig.json
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\bin\Debug\net8.0\potokiandtap.dll
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\bin\Debug\net8.0\potokiandtap.pdb
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.AssemblyInfoInputs.cache
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.AssemblyInfo.cs
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.csproj.CoreCompileInputs.cache
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.dll
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\refint\potokiandtap.dll
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.pdb
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\potokiandtap.genruntimeconfig.cache
+C:\Users\glagol\source\repos\potokiandtap\potokiandtap\obj\Debug\net8.0\ref\potokiandtap.dll
